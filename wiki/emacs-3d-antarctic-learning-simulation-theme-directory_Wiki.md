@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-antarctic-learning-simulation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D antarctic learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
